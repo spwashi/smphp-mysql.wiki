@@ -1,0 +1,1 @@
+# Documentation for the MySQL plugin for the SmPHP Framework
